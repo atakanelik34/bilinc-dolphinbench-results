@@ -54,4 +54,5 @@ The full records (every conversation, tool call, grade and cost, with the exact 
 
 ## License
 
-The grade files and this report: CC BY 4.0, ReARC Labs.
+- Code (`verify.py`): MIT, see [LICENSE](LICENSE).
+- The grade files and this report: CC BY 4.0, ReARC Labs.
